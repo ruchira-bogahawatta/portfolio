@@ -29,7 +29,7 @@ const Hero = () => {
             <span className="cursor" aria-hidden="true" />
           </p>
           <p className="mt-5 max-w-[60ch] text-ink-soft md:text-lg">
-            Software Engineer at Kaizens Group and a First Class Honours graduate in Information Systems from the
+            Software engineering professional and a First Class Honours graduate in Information Systems from the
             University of Colombo School of Computing. I work with C#/.NET, React, Next.js and relational
             databases, and look after Linux and Windows servers, deployments and domain configuration. I enjoy
             turning ideas into real solutions with a team, and I&apos;m always learning something new.
