@@ -85,7 +85,7 @@ const Contact = () => {
           />
           <div>
             <p className="font-semibold">Ruchira Bogahawatta</p>
-            <p className="text-sm text-ink-soft">Software Engineer, Kaizens Group</p>
+            <p className="text-sm text-ink-soft">Software Engineer</p>
           </div>
         </div>
       </div>
